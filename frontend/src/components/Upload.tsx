@@ -21,15 +21,15 @@ interface Props {
 export default function Upload(props: Props): ReactElement {
   const setFiles = props.files[1]
   return (
-      <FilePond
-        onupdatefiles={(files: FilePondFile[]): void => {
-          setFiles(files.map(f => f as FilePondBase64File))
-        }}
-        allowMultiple={true}
-        allowFileEncode={true}
-        maxFiles={1}
-        name="files"
-        labelIdle='Drag & Drop your files or <span class="filepond--label-action">Browse</span>'
-      />
+    <FilePond
+      onupdatefiles={(files: FilePondFile[]): void => {
+        setFiles(files.map(f => f as FilePondBase64File))
+      }}
+      allowMultiple={true}
+      allowFileEncode={true}
+      maxFiles={1}
+      name="files"
+      labelIdle='Drag & Drop your files or <span class="filepond--label-action">Browse</span>'
+    />
   )
 }

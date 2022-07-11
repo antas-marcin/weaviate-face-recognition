@@ -8519,10 +8519,10 @@ wbuf@^1.1.0, wbuf@^1.7.3:
   dependencies:
     minimalistic-assert "^1.0.0"
 
-weaviate-client@^2.10.1:
-  version "2.10.1"
-  resolved "https://registry.npmjs.org/weaviate-client/-/weaviate-client-2.10.1.tgz"
-  integrity sha512-xkG4wJss5qWiQGBF3zvk6R2z6JNirRk+7PVhl1Xvl0ub6HESIRb3QCPfvjzTAYrmgGl2i0AEeLzqucIiD/zjcA==
+weaviate-client@^2.11.0:
+  version "2.11.0"
+  resolved "https://registry.npmjs.org/weaviate-client/-/weaviate-client-2.11.0.tgz"
+  integrity sha512-B+h2jPEse9Dv/lQ+ew2SS4wH2O1rIwI4Lx8Ks3dTm5n5M9rqTPIBan6qD6r3DbJumJ/35DG1ElfsXcQzMg9rtA==
   dependencies:
     graphql-client "^2.0.1"
     isomorphic-fetch "^2.2.1"

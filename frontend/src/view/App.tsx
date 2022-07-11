@@ -24,7 +24,7 @@ export default function App(): ReactElement<HTMLElement> {
 
   useEffect(() => {
     fetch()
-  }, [files])
+  }, [fetch, files])
 
   const renderImage = (img: PersonImage, index: number): ReactElement<HTMLDivElement> => {
     return <div key={index} className='row'>
@@ -39,7 +39,7 @@ export default function App(): ReactElement<HTMLElement> {
       </div>
       <div className='row-details'>
         <div>Name: {img.name}</div>
-        { img.certainty && <div>Certainty: {img.certainty * 100}%</div> }
+        { img.certainty && <div>Certainty: {(img.certainty * 100).toFixed(2)}%</div> }
       </div>
     </div>
   }
@@ -56,7 +56,7 @@ export default function App(): ReactElement<HTMLElement> {
           />
           <div>
             <h2 className="title">
-              Weaviate <code>v1.13.2</code> Image Module
+              Weaviate <code>v1.14.1</code> Image Module
             </h2>
             <h3 className="subtitle">Face Recognition Demo</h3>
           </div>
