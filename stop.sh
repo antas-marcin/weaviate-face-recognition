@@ -2,4 +2,5 @@
 
 set -eou pipefail
 
-docker-compose down
+docker compose down
+
