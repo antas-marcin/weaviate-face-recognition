@@ -11,15 +11,18 @@ curl \
     -H "Content-Type: application/json" \
     -d '{
       "class": "FaceRecognition",
-      "moduleConfig": {
-          "img2vec-neural": {
-              "imageFields": [
-                  "image"
-              ]
+      "vectorConfig": {
+          "default": {
+              "vectorizer": {
+                  "img2vec-neural": {
+                      "imageFields": [
+                          "image"
+                      ]
+                  }
+              },
+              "vectorIndexType": "hnsw"
           }
       },
-      "vectorIndexType": "hnsw",
-      "vectorizer": "img2vec-neural",
       "properties": [
         {
           "dataType": [
